@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DW服务器 - 我的世界Java版服务器</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://img.cdn1.vip/i/689310773e6ed_1754468471.webp" type="image/webp">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DW服务器</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="screenshots.html">截图</a></li>
+                    <li><a href="map.html">在线地图</a></li>
+                    <li><a href="team.html">管理团队</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>欢迎来到DW服务器</h2>
+                <p>一个充满创意和乐趣的我的世界Java版服务器</p>
+                <div class="server-info">
+                    <h3>服务器信息</h3>
+                    <p><strong>IP地址:</strong> dwmc.fun</p>
+                    <p><strong>版本:</strong> 1.21.1</p>
+                    <p><strong>版本类型:</strong> 正版验证</p>
+                </div>
+                <div class="features">
+                    <h3>服务器特色</h3>
+                    <ul>
+                        <li>✅ 稳定的服务器环境</li>
+                        <li>✅ 丰富的自定义内容</li>
+                        <li>✅ 友好的社区氛围</li>
+                        <li>✅ 定期更新和维护</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="connect">
+            <div class="container">
+                <h2>如何连接</h2>
+                <ol>
+                    <li>打开Minecraft Java版客户端</li>
+                    <li>选择版本1.21.1</li>
+                    <li>进入多人游戏</li>
+                    <li>点击添加服务器</li>
+                    <li>服务器名称输入"DW服务器"</li>
+                    <li>服务器地址输入"dwmc.fun"</li>
+                    <li>点击完成并连接</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DW服务器. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 添加一些交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            // 检查当前页面并设置活动链接
+            const currentPage = window.location.pathname.split('/').pop();
+            const activeLink = document.querySelector(`nav a[href="${currentPage}"]`);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>
